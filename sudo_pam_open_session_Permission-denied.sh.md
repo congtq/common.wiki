@@ -19,6 +19,9 @@ sudo bash -c "echo '${TEMP_BASH_HERE_DOCUMENT}' >> /etc/sysctl.conf"
 printf "\n\n\n\n" && cat /etc/sysctl.conf
 
 
+printf "\n\n\n\n" && sudo shutdown -r 0
+
+
 
 sudo rsync -avt /etc/security/limits.conf /etc/security/limits.conf.org
 TEMP_BASH_HERE_DOCUMENT=$(cat <<'BASH_HERE_DOCUMENT'
