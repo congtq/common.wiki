@@ -42,4 +42,8 @@ printf "\n\n\n\n" && cat /etc/security/limits.conf
 printf "\n\n\n\n" && ulimit -n
 
 printf "\n\n\n\n" && sudo shutdown -r 0
+
+
+
+printf "\n\n\n\n" && ulimit -n
 ```
