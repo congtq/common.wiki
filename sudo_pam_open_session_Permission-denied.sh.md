@@ -9,6 +9,8 @@ exit
 
 
 
+printf "\n\n\n\n" && ulimit -n
+
 sudo rsync -avt /etc/sysctl.conf /etc/sysctl.conf.org
 TEMP_BASH_HERE_DOCUMENT=$(cat <<'BASH_HERE_DOCUMENT'
 fs.nr_open=9999999
@@ -18,10 +20,13 @@ BASH_HERE_DOCUMENT
 sudo bash -c "echo '${TEMP_BASH_HERE_DOCUMENT}' >> /etc/sysctl.conf"
 printf "\n\n\n\n" && cat /etc/sysctl.conf
 
+printf "\n\n\n\n" && ulimit -n
 
 printf "\n\n\n\n" && sudo shutdown -r 0
 
 
+
+printf "\n\n\n\n" && ulimit -n
 
 sudo rsync -avt /etc/security/limits.conf /etc/security/limits.conf.org
 TEMP_BASH_HERE_DOCUMENT=$(cat <<'BASH_HERE_DOCUMENT'
@@ -33,4 +38,8 @@ BASH_HERE_DOCUMENT
 )
 sudo bash -c "echo '${TEMP_BASH_HERE_DOCUMENT}' >> /etc/security/limits.conf"
 printf "\n\n\n\n" && cat /etc/security/limits.conf
+
+printf "\n\n\n\n" && ulimit -n
+
+printf "\n\n\n\n" && sudo shutdown -r 0
 ```
