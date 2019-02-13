@@ -1,3 +1,4 @@
+```sh
 # MacOS: 10.14.3
 # Timestamp: 2019-02-13 11:30 UTC+7
 
@@ -55,3 +56,4 @@ yarn -v
 # Mattermost
 clear && brew search "/mattermost/"
 brew cask install mattermost
+```
